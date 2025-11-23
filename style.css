@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Angkor&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(136, 0, 166);
+    overflow-x: hidden;
+}
+#welcome{
+    width: 700px;
+    height: 420px;
+    border: 10px solid rgb(186, 186, 186);
+    border-radius: 25px;
+    margin: auto;
+    margin-top: 10%;
+    background: rgb(2,0,36);
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,34,121,1) 35%, rgba(158,3,171,1) 100%);
+    position: relative;
+}
+#welcome h1{
+    font-family: "Angkor", serif;
+}
+#welcome input{
+    width: 350px;
+    height: 50px;
+    border-radius: 8px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: blueviolet;
+    border: 2px solid white;
+}
+#welcome input#name::placeholder {
+    color: white;
+    font-weight: bold;
+}
+#welcome input:focus {
+    outline:none;
+    border:none;
+}
+.logo{
+    width: 650;
+    height: 80px;
+    border-top-left-radius:20px !important;
+    border-top-right-radius:20px !important;
+    font-family: "Angkor", serif;
+}
+.logo img{
+    width: 220px;
+    height: 70px;
+}
+.enterName{
+    color: rgb(0, 255, 0);
+}
+.playNow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+.playNow button{
+    position: absolute;
+    bottom: 55px;
+    border: none;
+    background: none;
+    color: white;
+    font-size: large !important;
+    font-weight: bolder !important;
+}
+.bn5{
+    padding: 0.6em 2em;
+    border: none;
+    outline: none;
+    color: rgb(136, 0, 166);
+    background: #ffffff;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 10px;
+    text-decoration: none;
+  }
+  .bn5:before {
+    content: "";
+    background: linear-gradient(
+      45deg,
+      #ff0000,
+      #ff7300,
+      #fffb00,
+      #48ff00,
+      #00ffd5,
+      #002bff,
+      #7a00ff,
+      #ff00c8,
+      #ff0000
+    );
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(5px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowingbn5 20s linear infinite;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    border-radius: 10px;
+  }
+  
+  @keyframes glowingbn5 {
+    0% {
+      background-position: 0 0;
+    }
+    50% {
+      background-position: 400% 0;
+    }
+    100% {
+      background-position: 0 0;
+    }
+  }
+  
+  .bn5:active {
+    color: #ffffff;
+  }
+  
+  .bn5:active:after {
+    background: transparent;
+  }
+  
+  .bn5:hover:before {
+    opacity: 1;
+  }
+  
+  .bn5:after {
+    z-index: -1;
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+  }
+.arrow i{
+    position: absolute;
+    top: 95%;
+    right: 25px;
+    bottom: -10px;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+.arrow i :hover{
+    cursor: pointer;
+}
+#quiz-container{
+    width: 700px;
+    height: 470px;
+    border: 10px solid rgb(186, 186, 186);
+    border-radius: 25px;
+    margin: auto;
+    margin-top: 6%;
+    background: rgb(2,0,36);
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,34,121,1) 35%, rgba(158,3,171,1) 100%);
+    position: relative;
+    display: none;
+}
+#quiz-container h1{
+    font-family: "Angkor", serif;
+}
+.next{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+.next button{
+    position: absolute;
+    bottom: 5px;
+    border: none;
+    background: none;
+    color: white;
+    font-size: large !important;
+    font-weight: bolder !important;
+}
+#result{
+  width: 700px;
+  height: 420px;
+  border: 10px solid rgb(186, 186, 186);
+  border-radius: 25px;
+  margin: auto;
+  background: rgb(2,0,36);
+  background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,34,121,1) 35%, rgba(158,3,171,1) 100%);
+  position: relative;
+  display: none;
+}
+#options_container label {
+  margin-top: 10px !important;
+  padding: 10px;
+  background-color: white;
+  font-size: large;
+  font-weight: 600;
+  border: 1px solid #ffffff;
+  color: rgb(136, 0, 166);
+  border-radius: 5px;
+  width: 70%;
+  margin: 0 auto;
+}
+#options_container input[type="radio"] {
+  transform: scale(1.5);
+  margin-right: -20px;
+}
